@@ -1,0 +1,8 @@
+order_id,product,warehouse,customer,order_date,delivery_date
+O-88213,Home Espresso Kit,Dallas,C-4471,2026-03-01,2026-03-03
+O-88240,Home Espresso Kit,Dallas,C-4502,2026-03-03,2026-03-05
+O-88291,Desk Lamp,Chicago,C-4560,2026-03-05,2026-03-07
+O-88350,Home Espresso Kit,Dallas,C-4599,2026-03-08,2026-03-11
+O-88402,Bluetooth Speaker,Dallas,C-4610,2026-03-12,2026-03-14
+O-88459,Desk Lamp,Chicago,C-4650,2026-03-15,
+O-88490,Home Espresso Kit,Dallas,C-4671,2026-03-18,2026-03-21

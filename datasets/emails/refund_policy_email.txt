@@ -1,0 +1,17 @@
+From: ops-lead@novacart.ai
+To: warehouse-dallas@novacart.ai
+Subject: Reminder - refund approval threshold
+Date: 2026-01-10
+
+Team,
+
+Reminder of current policy: any refund under $100 tied to packaging damage can be
+auto-approved by the warehouse lead without escalation. Anything at or above $100
+needs manager sign-off.
+
+Note: this policy was updated on 2026-03-15 to raise the auto-approval threshold to
+$150 - if you're reading this email as your reference, check the updated policy doc
+before applying the old $100 threshold, since this message itself is now outdated.
+
+Thanks,
+Ops Lead

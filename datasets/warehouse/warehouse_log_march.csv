@@ -1,0 +1,7 @@
+shipment_id,warehouse,delay_days,damage_reported,temperature_c,notes
+S-501,Dallas,0,true,22,Packaging split during transit; contents undamaged but seal broken
+S-502,Dallas,1,true,23,Box crushed corner; packaging supplied did not meet spec
+S-503,Chicago,0,false,20,No issues reported
+S-504,Dallas,2,true,24,Packaging tape failed; multiple units affected
+S-505,Singapore,0,false,28,No issues reported
+S-506,Dallas,0,true,22,Recurrent packaging failure from new supplier batch

@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+alembic
+pydantic
+pydantic-settings
+python-jose[cryptography]
+# passlib[bcrypt]
+python-multipart
+qdrant-client
+google-generativeai
+httpx
+pytest
+pytest-asyncio
+bcrypt==4.0.1

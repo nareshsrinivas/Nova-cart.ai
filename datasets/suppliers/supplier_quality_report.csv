@@ -1,0 +1,5 @@
+supplier,product,defect_rate_pct,quality_score,inspection_date,notes
+Supplier Alpha,Shipping Boxes Type B,8.4,62,2026-02-28,Defect rate rose sharply after switching corrugate vendor in February
+Supplier Beta,Shipping Boxes Type A,1.1,94,2026-02-28,Stable quality, no action needed
+Supplier Alpha,Packing Tape,6.9,58,2026-03-10,Adhesive failing in transit; root cause traced to Feb corrugate/tape batch change
+Supplier Gamma,Void Fill,0.9,97,2026-03-10,No issues

@@ -1,0 +1,9 @@
+refund_id,order_id,refund_reason,amount,date
+R-1001,O-88213,Damaged packaging on arrival,49.99,2026-03-03
+R-1002,O-88240,Damaged packaging on arrival,89.50,2026-03-05
+R-1003,O-88291,Item not as described,19.99,2026-03-07
+R-1004,O-88350,Damaged packaging on arrival,120.00,2026-03-11
+R-1005,O-88350,Damaged packaging on arrival,120.00,2026-03-11
+R-1006,O-88402,Damaged packaging on arrival,64.25,2026-03-14
+R-1007,O-88459,Late delivery,15.00,2026-03-18
+R-1008,O-88490,Damaged packaging on arrival,72.10,2026-03-21
